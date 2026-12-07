@@ -37,6 +37,7 @@ Tinkercad Simulation
 <img width="1295" height="702" alt="arduino" src="https://github.com/user-attachments/assets/2dc4593f-ed46-41b0-a374-b1341ea43774" />
 
 Hardware Circuit
+<img width="2880" height="2160" alt="IMG_1830" src="https://github.com/user-attachments/assets/218ae537-c776-4a4e-a0b4-7fd693920d8c" />
 
 
 How to Run
@@ -47,18 +48,6 @@ Open the Serial Monitor at 9600 baud to see the game output.
 In Tinkercad, paste the code into the Text code editor and click Start Simulation.
 
 Sample Serial Monitor Output
-
-Level 2:
-LED sequence: LR
-You pressed: LR
-Correct! Move to Level 3!
-
-Level 3:
-LED sequence: LRR
-You pressed: LRL
-Wrong! Game Over!
-
-
 
 Level 2:        
 LED sequence: LR   
