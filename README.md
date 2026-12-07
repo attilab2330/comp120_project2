@@ -34,6 +34,7 @@ Circuit
 The buttons use pull-up resistors, so they read LOW when pressed.
 
 Tinkercad Simulation
+<img width="1295" height="702" alt="arduino" src="https://github.com/user-attachments/assets/2dc4593f-ed46-41b0-a374-b1341ea43774" />
 
 Hardware Circuit
 
