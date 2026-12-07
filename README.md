@@ -49,19 +49,13 @@ In Tinkercad, paste the code into the Text code editor and click Start Simulatio
 Sample Serial Monitor Output
 
 Level 2:
-
 LED sequence: LR
-
 You pressed: LR
-
 Correct! Move to Level 3!
 
 Level 3:
-
 LED sequence: LRR
-
 You pressed: LRL
-
 Wrong! Game Over!
 
 
